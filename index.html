@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carlos García · Asesor inmobiliario Grupo Casillas</title>
+<meta name="description" content="Carlos García, asesor de Grupo Casillas. Departamentos con crédito Infonavit o bancario en Tonalá y Guadalajara: Altos del Parque, Punta Patria y Punta Norte. Atención diaria de 8 a 21 h.">
+<meta property="og:title" content="Carlos García · Tu depa con tu Infonavit o tu banco">
+<meta property="og:description" content="Altos del Parque, Punta Patria y Punta Norte de Grupo Casillas. Te digo cuánto te alcanza y te acompaño hasta la entrega.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23B4472C'/%3E%3Crect x='8' y='8' width='16' height='16' rx='2' fill='none' stroke='%23E8B04A' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F6EFE6; --sand:#EADBC8; --paper:#FFFBF6; --brick:#B4472C; --brick-d:#8E3520;
+  --wine:#5A1B24; --wine-d:#40121A; --ink:#221917; --muted:#6E5F57; --line:#E6D7C6;
+  --mustard:#E8B04A; --cobalt:#2F55C8; --pink:#D95A8E; --wa:#1E9E55;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 'Figtree',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:'Archivo',sans-serif;font-stretch:118%;font-weight:800;letter-spacing:-.015em;line-height:1.02;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)}
+.eyebrow:before{content:"";width:14px;height:14px;border:3px solid currentColor;border-radius:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s;white-space:nowrap;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#178246}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(246,239,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .mk{width:40px;height:40px;border-radius:9px;background:var(--brick);display:grid;place-items:center;flex:none}
+.brand .mk i{width:20px;height:20px;border:3.5px solid var(--mustard);border-radius:3px;display:block}
+.brand b{display:block;font-family:'Archivo';font-stretch:115%;font-weight:800;font-size:18px;line-height:1.1}
+.brand small{display:block;font-size:12.5px;color:var(--muted)}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px}
+.links a{text-decoration:none}
+.links a:hover{color:var(--brick)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{padding:64px 0 80px;position:relative}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,6.2vw,78px);margin:18px 0 22px}
+.hero h1 .u{color:var(--brick)}
+.lead{font-size:19px;color:#4A3D37;max-width:560px;margin:0 0 28px}
+.price{display:inline-flex;align-items:baseline;gap:10px;background:var(--wine);color:#fff;border-radius:14px;padding:12px 18px;margin:0 0 28px}
+.price span{font-size:14px;opacity:.85}
+.price b{font-family:'Archivo';font-stretch:115%;font-size:26px;font-weight:800;color:var(--mustard)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:15px;color:var(--muted);font-weight:600}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.facts span:before{content:"";width:8px;height:8px;border-radius:2px;background:var(--brick)}
+.fine{font-size:12.5px;color:var(--muted);margin-top:14px}
+
+/* the window frame — concentric: outer radius = inner radius + padding */
+.win{position:relative;justify-self:center;width:min(100%,460px)}
+.win-frame{--pad:16px;--r:30px;background:var(--mustard);padding:var(--pad);border-radius:var(--r);box-shadow:0 30px 60px -28px rgba(90,27,36,.45)}
+.win-frame img{width:100%;height:auto;aspect-ratio:1380/1520;object-fit:cover;border-radius:calc(var(--r) - var(--pad));background:var(--sand)}
+.win-tag{position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 20px;display:flex;align-items:center;gap:10px;white-space:nowrap;box-shadow:0 10px 24px -12px rgba(34,25,23,.35)}
+.win-tag b{font-family:'Archivo';font-stretch:112%;font-weight:800;font-size:16px}
+.win-tag em{font-style:normal;font-size:13px;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(30,158,85,.18)}
+
+section{padding:96px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.sh h2{font-size:clamp(34px,4.4vw,54px);margin-top:14px;max-width:700px}
+.sh p{max-width:420px;color:var(--muted);margin:0}
+
+/* credito */
+.credito{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ct{border:1.5px solid var(--line);border-radius:22px;padding:30px 26px;background:var(--cream);position:relative}
+.ct .k{font-family:'Archivo';font-stretch:125%;font-weight:900;font-size:15px;letter-spacing:.08em;color:var(--brick)}
+.ct h3{font-size:26px;margin:14px 0 10px}
+.ct p{margin:0;color:#4A3D37;font-size:16px}
+.ct.hl{background:var(--brick);border-color:var(--brick);color:#fff}
+.ct.hl .k{color:var(--mustard)}
+.ct.hl p{color:#FBE7DE}
+.nss{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-radius:22px;padding:24px 28px;background:var(--wine);color:#fff}
+.nss h3{font-size:22px}
+.nss p{margin:6px 0 0;color:#E9CFD3;font-size:15px}
+
+/* desarrollos */
+.dev{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:44px 0;border-top:1.5px solid var(--line)}
+.dev:first-of-type{border-top:0;padding-top:0}
+.dev.rev .gal{order:2}
+.gal-main{border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:var(--sand)}
+.gal-main img{width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.thumbs button{padding:0;border:3px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:4/3;background:var(--sand)}
+.thumbs button.on{border-color:var(--brick)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.num{font-family:'Archivo';font-stretch:125%;font-weight:900;font-size:15px;color:var(--brick);letter-spacing:.08em}
+.dev h3{font-size:clamp(34px,4vw,48px);margin:8px 0 6px}
+.zone{font-weight:600;color:var(--muted);margin:0 0 16px}
+.st{display:inline-block;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--sand);color:var(--wine);margin-bottom:16px}
+.dev p.d{margin:0 0 20px;color:#4A3D37}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:18px;background:var(--paper)}
+.specs div{padding:14px 12px;text-align:center;border-left:1.5px solid var(--line)}
+.specs div:first-child{border-left:0}
+.specs b{display:block;font-family:'Archivo';font-stretch:115%;font-weight:800;font-size:20px}
+.specs span{font-size:13px;color:var(--muted)}
+.am{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.am li{font-size:14px;padding:6px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--paper)}
+.fit{font-size:15px;border-left:4px solid var(--mustard);padding:2px 0 2px 14px;margin:0 0 22px}
+.dev .ctas .btn{padding:13px 20px;font-size:15px}
+.note{font-size:13px;color:var(--muted);margin-top:30px}
+
+/* zonas */
+.zonas{background:var(--brick);color:#fff;position:relative;overflow:hidden}
+.zonas .eyebrow{color:var(--mustard)}
+.zonas .sh p{color:#F6D9CE}
+.zl{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.z{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);border-radius:20px;padding:22px 20px;display:flex;flex-direction:column;gap:12px;min-height:190px}
+.z h3{font-size:21px}
+.z span{font-size:14px;color:#F6D9CE}
+.z a{margin-top:auto;font-weight:700;font-size:14px;color:var(--mustard);text-decoration:none}
+.z a:hover{text-decoration:underline}
+.brickbg{position:absolute;inset:0;opacity:.07;pointer-events:none;background-image:linear-gradient(#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px);background-size:64px 32px}
+
+/* proceso */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s;border:1.5px solid var(--line);border-radius:24px;overflow:hidden;background:var(--paper)}
+.step{padding:28px 22px;border-left:1.5px solid var(--line);counter-increment:s}
+.step:first-child{border-left:0}
+.step:before{content:counter(s,decimal-leading-zero);font-family:'Archivo';font-stretch:125%;font-weight:900;font-size:34px;color:var(--sand);display:block;line-height:1;margin-bottom:16px;-webkit-text-stroke:1.5px var(--brick)}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{margin:0;font-size:15px;color:#4A3D37}
+
+/* sobre mi */
+.about{background:var(--wine);color:#fff}
+.ag{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.about .eyebrow{color:var(--mustard)}
+.about h2{font-size:clamp(34px,4.2vw,52px);margin:14px 0 20px}
+.about p{color:#EBD3D6;font-size:18px;margin:0 0 16px}
+.pic{border-radius:24px;overflow:hidden;border:2px solid rgba(255,255,255,.18);aspect-ratio:1/1}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.pts div{border:1.5px solid rgba(255,255,255,.2);border-radius:16px;padding:16px}
+.pts b{display:block;font-family:'Archivo';font-stretch:115%;font-size:17px;color:var(--mustard)}
+.pts span{font-size:14px;color:#EBD3D6}
+.soc{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;padding:10px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35)}
+.soc a:hover{background:rgba(255,255,255,.1)}
+
+/* faq */
+.fq{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+details{background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:20px 22px}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:'Archivo';font-weight:800;font-size:22px;color:var(--brick);line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:12px 0 0;color:#4A3D37;font-size:16px}
+
+/* contacto */
+.cg2{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.hours{margin-top:26px;border-radius:20px;background:var(--sand);padding:22px 24px}
+.hours b{font-family:'Archivo';font-stretch:115%;font-weight:800;font-size:22px;display:block}
+.hours span{color:#4A3D37;font-size:15px}
+form{background:var(--paper);border:1.5px solid var(--line);border-radius:24px;padding:30px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.fld label{font-size:14px;font-weight:700}
+.fld input,.fld select{font:inherit;font-size:16px;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);width:100%}
+.fld input:focus,.fld select:focus{outline:2px solid var(--brick);outline-offset:1px}
+form .btn{width:100%;margin-top:6px}
+.consent{font-size:13px;color:var(--muted);margin:12px 0 0}
+
+footer{background:var(--ink);color:#CDBFB6;padding:48px 0 34px;font-size:14px}
+.fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:start}
+footer b{color:#fff;font-family:'Archivo';font-stretch:115%;font-size:18px}
+footer a{color:var(--mustard)}
+.legal{border-top:1px solid #3A2E2A;margin-top:28px;padding-top:20px;font-size:12.5px;color:#9C8C82}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:none;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.4)}
+.fab .ico{width:30px;height:30px}
+
+@media (max-width:980px){
+  .links{display:none}
+  .hero-g,.ag,.cg2{grid-template-columns:1fr}
+  .hero{padding:40px 0 70px}
+  .win{order:-1;width:min(100%,330px)}
+  .cg{grid-template-columns:1fr}
+  .dev{grid-template-columns:1fr;gap:26px}
+  .dev.rev .gal{order:0}
+  .zl{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .step{border-left:0;border-top:1.5px solid var(--line)}
+  .step:first-child{border-top:0}
+  .fq{grid-template-columns:1fr}
+  .pic{max-width:420px}
+  .fab{display:grid}
+  section{padding:72px 0}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  body{font-size:16px}
+  .nav .btn span{display:none}
+  .nav .btn{padding:11px 13px}
+  .brand small{display:none}
+  .lead{font-size:17px}
+  .ctas .btn{width:100%}
+  .zl{grid-template-columns:1fr}
+  .z{min-height:0}
+  .row{grid-template-columns:1fr}
+  .pts{grid-template-columns:1fr}
+  .eyebrow{font-size:12px;letter-spacing:.1em}
+  .win-frame{--pad:12px;--r:24px}
+  .specs b{font-size:17px}
+  form{padding:22px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.92 9.92 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1 6.99-12.59 8.24 8.24 0 0 1 8.23 8.23 8.24 8.24 0 0 1-8.23 8.22Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol><symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8h3.2Z"/></symbol><symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 8c-.1-1.6-.4-3-1.6-4.3C19.1 2.5 17.6 2.1 16 2c-1.6-.1-6.4-.1-8 0-1.6.1-3 .4-4.3 1.6C2.5 4.9 2.1 6.4 2 8c-.1 1.6-.1 6.4 0 8 .1 1.6.4 3 1.6 4.3C4.9 21.5 6.4 21.9 8 22c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.3-1.6 1.2-1.3 1.5-2.7 1.6-4.3.1-1.6.1-6.4 0-8Zm-2 9.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.5.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.5.4-5.7a3.3 3.3 0 0 1 1.8-1.8C7.5 4 10.6 4.2 12 4.2s4.5-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.5-.4 5.7Z"/></symbol></svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <span class="mk"><i></i></span>
+      <span><b>Carlos García</b><small>Asesor inmobiliario · Grupo Casillas</small></span>
+    </a>
+    <nav class="links">
+      <a href="#credito">Crédito</a><a href="#desarrollos">Desarrollos</a><a href="#zonas">Zonas</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-wa" data-wa="Hola Carlos, vi tu página y quiero información de departamentos." href="#"><svg class="ico"><use href="#wa"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-g">
+    <div>
+      <span class="eyebrow">Grupo Casillas · Tonalá y Guadalajara</span>
+      <h1>Tu depa propio, con tu <span class="u">Infonavit</span> o tu banco.</h1>
+      <p class="lead">Soy Carlos García. Reviso cuánto te presta tu crédito, te enseño los números claros y te llevo a conocer Altos del Parque, Punta Patria o Punta Norte. Te acompaño hasta que te entreguen las llaves.</p>
+      <div class="price"><span>2 recámaras desde</span><b>$1.4 millones*</b></div>
+      <div class="ctas">
+        <a class="btn btn-wa" data-wa="Hola Carlos, quiero saber cuánto me alcanza con mi crédito para un depa." href="#"><svg class="ico"><use href="#wa"/></svg>¿Cuánto me alcanza?</a>
+        <a class="btn btn-line" href="#desarrollos">Ver desarrollos</a>
+      </div>
+      <div class="facts"><span>Infonavit</span><span>Crédito bancario</span><span>Infonavit + banco</span><span>Te atiendo diario de 8 a 21 h</span></div>
+      <p class="fine">*Altos del Parque, Tonalá. Precio de referencia sujeto a cambio y disponibilidad.</p>
+    </div>
+    <div class="win">
+      <div class="win-frame"><img src="img/carlos.jpg" alt="Carlos García, asesor inmobiliario de Grupo Casillas" width="1380" height="1520" fetchpriority="high"></div>
+            <div class="win-tag"><span class="dot"></span><b>Carlos García</b><em>Responde hoy</em></div>
+    </div>
+  </div>
+</section>
+
+<section id="credito" class="credito">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow">Con qué compras</span><h2>Tu crédito ya alcanza para más de lo que crees</h2></div>
+      <p>La mayoría de mis clientes compra con Infonavit o con banco. Lo revisamos juntos antes de elegir depa, para que no te enamores de uno que no te toca.</p>
+    </div>
+    <div class="cg">
+      <div class="ct hl"><span class="k">01</span><h3>Infonavit</h3><p>Usamos tu precalificación y tu subcuenta de vivienda. Te digo en qué desarrollo y prototipo te alcanza, y cuánto quedaría de mensualidad.</p></div>
+      <div class="ct"><span class="k">02</span><h3>Infonavit + banco</h3><p>Si tu Infonavit se queda corto, lo combinamos con un crédito bancario (Cofinavit) o sumamos crédito con tu pareja o familiar.</p></div>
+      <div class="ct"><span class="k">03</span><h3>Crédito bancario</h3><p>Comparamos tasa, enganche y plazo entre bancos y te ayudo a integrar tus papeles para que el trámite no se atore.</p></div>
+    </div>
+    <div class="nss">
+      <div><h3>¿No sabes cuánto te presta el Infonavit?</h3><p>Entra a Mi Cuenta Infonavit, saca captura de tu precalificación y mándamela. Te contesto con opciones.</p></div>
+      <a class="btn btn-wa" data-wa="Hola Carlos, te mando mi precalificación del Infonavit para ver qué depa me alcanza." href="#"><svg class="ico"><use href="#wa"/></svg>Mandar mi precalificación</a>
+    </div>
+  </div>
+</section>
+
+<section id="desarrollos">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow">Desarrollos</span><h2>Tres proyectos, tres formas de estrenar</h2></div>
+      <p>Proyectos de Grupo Casillas en zonas que conozco bien. Pídeme precios del día, unidades disponibles y el brochure.</p>
+    </div>
+    <div id="devs"></div>
+    <p class="note">Imágenes ilustrativas; el proyecto final puede variar. Precios, disponibilidad y fechas de entrega sujetos a cambio sin previo aviso. Consulta condiciones vigentes conmigo.</p>
+  </div>
+</section>
+
+<section id="zonas" class="zonas">
+  <div class="brickbg"></div>
+  <div class="wrap" style="position:relative">
+    <div class="sh">
+      <div><span class="eyebrow">Zonas</span><h2>Si vives o trabajas por aquí, tengo opción cerca</h2></div>
+      <p>Compra sin cambiar tu vida de lugar: cerca de tu trabajo, tu familia y tus rutas de siempre.</p>
+    </div>
+    <div class="zl">
+      <div class="z"><h3>Tlaquepaque centro</h3><span>A minutos por Av. La Barca y Malecón.</span><a href="#altos-del-parque">Altos del Parque →</a></div>
+      <div class="z"><h3>Tonalá</h3><span>Col. Jalisco, a pasos de Av. Malecón.</span><a href="#altos-del-parque">Altos del Parque →</a></div>
+      <div class="z"><h3>Estadio Jalisco</h3><span>Lomas de Independencia, al norte de la ciudad.</span><a href="#punta-norte">Punta Norte →</a></div>
+      <div class="z"><h3>Colonia Moderna</h3><span>Acceso rápido a Lázaro Cárdenas y 8 de Julio.</span><a href="#punta-patria">Punta Patria →</a></div>
+      <div class="z"><h3>5 de Mayo</h3><span>Sobre Av. Patria, en la misma colonia.</span><a href="#punta-patria">Punta Patria →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow">Cómo trabajamos</span><h2>De la primera llamada a las llaves</h2></div>
+      <p>Cada paso con fecha y sin sorpresas. Si algo se atora, yo lo destrabo con el desarrollador y el banco.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Platicamos</h3><p>Me cuentas qué buscas y con qué crédito cuentas. 10 minutos por llamada o WhatsApp.</p></div>
+      <div class="step"><h3>Revisamos tu crédito</h3><p>Precalificación, enganche y mensualidad real antes de ver depas.</p></div>
+      <div class="step"><h3>Visitamos</h3><p>Te llevo al desarrollo y al depa muestra, en el horario que te acomode.</p></div>
+      <div class="step"><h3>Apartas</h3><p>Elegimos unidad, apartas y armamos tu expediente de crédito.</p></div>
+      <div class="step"><h3>Firmas y estrenas</h3><p>Firma en notaría y entrega de tu depa. Sigo al pendiente después.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre-mi" class="about">
+  <div class="wrap ag">
+    <div class="pic"><img src="img/carlos.jpg" alt="Carlos García" loading="lazy" width="1380" height="1520"></div>
+    <div>
+      <span class="eyebrow">Sobre mí</span>
+      <h2>Te explico los números sin letras chiquitas</h2>
+      <p>Soy asesor comercial en los desarrollos de Grupo Casillas. Me enfoco en personas que van a comprar con Infonavit o con crédito bancario, muchas veces su primer depa.</p>
+      <p>Mi trabajo es que sepas cuánto te alcanza, qué vas a pagar cada mes y qué depa te conviene, antes de que des un peso.</p>
+      <div class="pts">
+        <div><b>Infonavit y banco</b><span>Te ayudo con el trámite completo.</span></div>
+        <div><b>Diario 8 a 21 h</b><span>También fines de semana.</span></div>
+        <div><b>Tonalá y GDL</b><span>Conozco cada zona y cada proyecto.</span></div>
+      </div>
+      <div class="soc">
+        <a href="https://www.facebook.com/profile.php?id=61580575151641" target="_blank" rel="noopener"><svg class="ico"><use href="#fb"/></svg>Facebook</a>
+        <a href="https://www.instagram.com/carlosgarcia.realstate/" target="_blank" rel="noopener"><svg class="ico"><use href="#ig"/></svg>@carlosgarcia.realstate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que más me preguntan</h2></div></div>
+    <div class="fq">
+      <details><summary>¿Puedo comprar solo con mi Infonavit?</summary><p>Depende de tu precalificación y del depa. Con tu captura de Mi Cuenta Infonavit te digo en cuáles te alcanza y si conviene sumar un crédito bancario.</p></details>
+      <details><summary>¿Necesito enganche?</summary><p>En muchos casos tu subcuenta de vivienda cubre parte del enganche. Lo calculamos con tus números reales antes de apartar.</p></details>
+      <details><summary>¿Puedo juntar mi crédito con el de mi pareja?</summary><p>Sí. El Infonavit permite sumar créditos entre dos personas, aunque no estén casadas. Revisamos si les conviene.</p></details>
+      <details><summary>¿Cuánto cuesta tu asesoría?</summary><p>Para ti no tiene costo. Trabajo directo con los desarrollos de Grupo Casillas.</p></details>
+      <details><summary>¿Cuándo entregan los departamentos?</summary><p>Cada proyecto tiene su fecha. Altos del Parque y Punta Patria están en preventa con entrega en 2027; te confirmo la fecha vigente de la unidad que te guste.</p></details>
+      <details><summary>¿Puedo ir a ver el depa el fin de semana?</summary><p>Sí. Atiendo todos los días de 8 a 21 h. Escríbeme y agendamos la visita.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:20px">
+  <div class="wrap cg2">
+    <div>
+      <span class="eyebrow">Contacto</span>
+      <h2 style="font-size:clamp(34px,4.4vw,54px);margin-top:14px">Escríbeme y te contesto hoy</h2>
+      <p style="color:var(--muted);margin:18px 0 0">Llena tus datos y se abre WhatsApp con tu mensaje listo. Te mando precios, disponibilidad y opciones según tu crédito.</p>
+      <div class="hours"><b>Todos los días, 8:00 a 21:00</b><span>WhatsApp 33 5128 9152 · juan.garcia@asesorescasillas.com</span></div>
+    </div>
+    <form id="f">
+      <div class="row">
+        <div class="fld"><label for="n">Nombre</label><input id="n" required autocomplete="name" placeholder="Tu nombre"></div>
+        <div class="fld"><label for="z">¿Dónde vives o trabajas?</label><input id="z" placeholder="Ej. Tlaquepaque"></div>
+      </div>
+      <div class="row">
+        <div class="fld"><label for="d">Desarrollo</label><select id="d"><option>Me ayudas a elegir</option><option>Altos del Parque</option><option>Punta Patria</option><option>Punta Norte</option></select></div>
+        <div class="fld"><label for="c">¿Cómo vas a pagar?</label><select id="c"><option>Infonavit</option><option>Infonavit + banco</option><option>Crédito bancario</option><option>Contado</option><option>Aún no sé</option></select></div>
+      </div>
+      <div class="fld"><label for="h">¿Cuándo te marco?</label><select id="h"><option>Lo antes posible</option><option>En la mañana</option><option>En la tarde</option><option>En la noche (antes de las 9)</option></select></div>
+      <button class="btn btn-wa" type="submit"><svg class="ico"><use href="#wa"/></svg>Enviar por WhatsApp</button>
+      <p class="consent">Al enviar aceptas el <a href="privacidad.html">aviso de privacidad</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><b>Carlos García</b><br>Asesor inmobiliario · Grupo Casillas<br>Tonalá, Tlaquepaque y Guadalajara</div>
+      <div>WhatsApp 33 5128 9152<br>juan.garcia@asesorescasillas.com<br>Todos los días, 8 a 21 h</div>
+      <div><a href="privacidad.html">Aviso de privacidad</a><br><a href="https://www.facebook.com/profile.php?id=61580575151641" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/carlosgarcia.realstate/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <p class="legal">Sitio personal de Juan Carlos García De La Torre, asesor inmobiliario de Grupo Casillas. La información de los desarrollos proviene del material comercial de Grupo Casillas. Imágenes ilustrativas; precios, disponibilidad, superficies y fechas de entrega sujetos a cambio sin previo aviso. © <span id="y"></span></p>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola Carlos, vi tu página y quiero información." href="#" aria-label="Escribir por WhatsApp"><svg class="ico"><use href="#wa"/></svg></a>
+
+<script>
+const WA='523351289152';
+const waUrl=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const B='https://connect.grupocasillas.mx/archivos/documents/projects/';
+const DEVS=[
+ {id:'altos-del-parque',n:'Altos del Parque',z:'Col. Jalisco · Tonalá',st:'Preventa · Entrega ene 2027',
+  d:'Sobre Av. La Barca, a pasos de Av. Malecón y del Parque de la Solidaridad. Para dar el siguiente paso sin alejarte de lo que conoces, con ecotecnologías que bajan tus gastos.',
+  sp:[['80','deptos'],['2','recámaras'],['56 m²','superficie']],
+  am:['Calentador solar','Acceso controlado','Juegos infantiles','Terraza de eventos'],
+  fit:'Ideal si compras tu primer depa con Infonavit: 2 recámaras desde $1.4 millones.',pdf:B+'9368cf2b-43de-4bbf-8ce5-595ac756060a.pdf'},
+ {id:'punta-patria',n:'Punta Patria',z:'Col. 5 de Mayo · Guadalajara',st:'Preventa · Entrega mar 2027',
+  d:'Sobre Av. Patria, con solo 4 departamentos por piso. A 5 minutos de Lázaro Cárdenas y 8 de Julio, con salida rápida a Periférico Sur.',
+  sp:[['112','deptos'],['3 rec','+ 2 baños'],['4','torres']],
+  am:['Alberca','Gym','Coworking','Ludoteca','Game room','Seguridad 24/7'],
+  fit:'Ideal si tu familia necesita 3 recámaras y amenidades, con crédito bancario o Infonavit + banco.',pdf:B+'b3c4b6be-0430-46ce-a145-2fcb7d21cfc9.pdf'},
+ {id:'punta-norte',n:'Punta Norte',z:'Lomas de Independencia · Guadalajara',st:'70% vendido',
+  d:'Comunidad con parque lineal y certificación EDGE de eficiencia. Quedan pocas unidades disponibles.',
+  sp:[['336','deptos'],['2–3','recámaras'],['EDGE','certificado']],
+  am:['Parque lineal','Canchas','Asadores','Zona para perros'],
+  fit:'Ideal si buscas comunidad con áreas verdes cerca del Estadio Jalisco.',pdf:null}
+];
+document.getElementById('devs').innerHTML=DEVS.map((x,i)=>`
+<article class="dev${i%2?' rev':''}" id="${x.id}">
+  <div class="gal">
+    <div class="gal-main"><img src="img/${x.id}-1.jpg" alt="${x.n}" loading="lazy"></div>
+    <div class="thumbs">${[1,2,3,4].map(k=>`<button type="button" class="${k===1?'on':''}" data-src="img/${x.id}-${k}.jpg" aria-label="Foto ${k} de ${x.n}"><img src="img/${x.id}-${k}.jpg" alt=""></button>`).join('')}</div>
+  </div>
+  <div>
+    <span class="num">0${i+1}</span>
+    <h3>${x.n}</h3>
+    <p class="zone">${x.z}</p>
+    <span class="st">${x.st}</span>
+    <p class="d">${x.d}</p>
+    <div class="specs">${x.sp.map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div>
+    <ul class="am">${x.am.map(a=>`<li>${a}</li>`).join('')}</ul>
+    <p class="fit">${x.fit}</p>
+    <div class="ctas">
+      <a class="btn btn-wa" href="${waUrl(`Hola Carlos, me interesa ${x.n}. ¿Me compartes precios y disponibilidad?`)}" target="_blank" rel="noopener"><svg class="ico"><use href="#wa"/></svg>Precios por WhatsApp</a>
+      ${x.pdf?`<a class="btn btn-line" href="${x.pdf}" target="_blank" rel="noopener">Ver brochure</a>`:`<a class="btn btn-line" href="${waUrl(`Hola Carlos, ¿me mandas el brochure de ${x.n}?`)}" target="_blank" rel="noopener">Pedir brochure</a>`}
+    </div>
+  </div>
+</article>`).join('');
+document.querySelectorAll('.dev').forEach(d=>{
+  const main=d.querySelector('.gal-main img');
+  d.querySelectorAll('.thumbs button').forEach(b=>b.addEventListener('click',()=>{
+    d.querySelectorAll('.thumbs button').forEach(o=>o.classList.remove('on'));b.classList.add('on');main.src=b.dataset.src;
+  }));
+});
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waUrl(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();const v=id=>document.getElementById(id).value.trim();
+  const zona=v('z')?` Vivo/trabajo por ${v('z')}.`:'';
+  window.open(waUrl(`Hola Carlos, soy ${v('n')}.${zona} Me interesa: ${v('d')}. Voy a pagar con: ${v('c')}. Puedes marcarme: ${v('h')}.`),'_blank');
+});
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
